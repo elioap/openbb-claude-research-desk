@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "openbb": {
+      "command": "uvx",
+      "args": [
+        "--from", "openbb-mcp-server",
+        "--with", "openbb-sec",
+        "--with", "openbb-cboe",
+        "openbb-mcp", "--transport", "stdio"
+      ]
+    }
+  }
+}
